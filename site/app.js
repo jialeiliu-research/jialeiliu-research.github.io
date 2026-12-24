@@ -1,0 +1,119 @@
+const translations = {
+  '从自己的邮件整理流程出发，构建 Gmail 邮箱管家：分类邮件、提取原文简报，确认后执行可核验的操作。': 'A Gmail inbox organizer built from my own workflow: classify mail, extract source-grounded briefings, and execute reviewed, verifiable actions.',
+  '独立设计并实现 MCP 认证辅助、分类与证据校验、确认计划及执行核验。当前公开版本提供基础流程与模拟演示；后续优化模型接入、评估和真实 Gmail 集成。': 'Independently designed and implemented MCP authentication helpers, classification and evidence validation, reviewed plans, and execution verification. The public version provides a basic workflow and synthetic demo; model integration, evaluation, and live Gmail integration are follow-up work.',
+  '查看开源项目': 'View open-source project',
+  '前四项为个人工作经历的概述，企业实现与内部资料不公开。InboxButler 为个人开源项目。': 'The first four projects summarize my professional work; company implementations and internal materials remain private. InboxButler is a personal open-source project.',
+  '跳转到正文': 'Skip to content', '研究': 'Research', '项目': 'Projects', '关于': 'About', '联系我': 'Contact',
+  '关于我': 'About me', '联系': 'Contact', '刘佳磊': 'Jialei Liu',
+  '在 SAP 负责 TPM AI，探索 Agent 记忆与多模态。': 'I lead TPM AI at SAP and explore agent memory and multimodal AI.',
+  '把研究中的想法，做成能进入真实工作流的系统。': 'I turn research ideas into systems for real-world workflows.',
+  '探索我的项目': 'Explore my work', '了解我的研究': 'My research', '上海，中国': 'Shanghai, China',
+  '我关注信息如何被表达、保留与检索，': 'I study how information is represented, stored and retrieved,',
+  '以及这些过程如何影响 Agent 的理解与推理。': 'and how these processes shape an agent’s understanding and reasoning.',
+  '长对话记忆': 'Long-term memory', '在研': 'Ongoing research', '视觉信息与记忆': 'Visual information & memory', '探索研究': 'Exploratory research',
+  '将长对话中的事实、决策与状态变化，整理成可检索的结构化事件，探索记忆表示对召回质量的影响。': 'Organizing facts, decisions and state changes from long conversations into retrievable events to study how memory representation affects recall.',
+  '方法与进展': 'Approach & progress',
+  '提出结构化事件标注方案，并在 LoCoMo 基准上完成实验评估。围绕长对话中的记忆失真与关键信息遗漏，持续迭代记忆建模方法。': 'Developed a structured event annotation approach and evaluated it on the LoCoMo benchmark. The work continues to explore memory distortion and the loss of important information in long conversations.',
+  '主导设计、实现与交付。': 'Leading design, implementation and delivery.',
+  '关注模型输出之后的校验、集成与使用体验。': 'With attention to validation, integration and the experience of using AI.',
+  '全部项目': 'All projects', 'Agent 工作流': 'Agent workflows', '分析与理解': 'Analysis & understanding',
+  'B2B 报文诊断助手': 'B2B message diagnosis',
+  '让复杂的报文错误变得可理解。结合结构解析、规则与模型分析，辅助定位问题并组织排查建议。': 'Making complex message errors understandable through structural parsing, rules and model analysis, with guidance for investigation.',
+  '查看我的工作': 'My contribution',
+  '主导方案设计与实现，将诊断能力接入 SAP Joule。处理 XML、EDIFACT 和 JSON 报文，组织关键业务上下文，并构建业务知识检索流程。': 'Led the design and implementation, integrating diagnosis into SAP Joule. Processed XML, EDIFACT and JSON messages, organized key business context and built a business knowledge retrieval workflow.',
+  'Trading Partner 接入助手': 'Trading partner onboarding',
+  '把字段映射、规则校验与修正组织成多步流程，帮助业务配置从生成走向可用。': 'Connecting field mapping, rule validation and correction in a multi-step workflow to produce usable business configurations.',
+  '主导核心流程设计、实现与集成验证。结合 ReAct、Function Calling、Schema 查询和映射导入工具，对生成结果执行多轮校验。': 'Led core workflow design, implementation and integration validation. Combined ReAct, function calling, schema queries and mapping import tools to validate generated results across multiple steps.',
+  '自然语言批量修改助手': 'Natural-language batch updates',
+  '从一句需求到可核对的修改方案。通过澄清、预览与确认，将模型规划连接到业务执行。': 'Turning a request into a reviewable update plan. Clarification, previews and confirmation connect model planning with business execution.',
+  '主导设计、实现与交付。支持多轮调整、逐对象修改方案和字段校验，提供修改前后对比、数据冲突检测与任务结果追踪。': 'Led design, implementation and delivery. Supported multi-turn refinements, per-object update plans and field validation, with before-and-after comparisons, conflict detection and task tracking.',
+  '模板演化分析助手': 'Template evolution analysis',
+  '让版本变化有迹可循。以确定性差异作为证据，生成能追溯、可核对的演进解释。': 'Making version changes traceable. Deterministic differences provide evidence for verifiable explanations of how a configuration evolved.',
+  '主导设计、实现与交付。校验模型解释中的引用与版本归属，集成后端 API 和 UI5 界面，支持版本选择与变化分类筛选。': 'Led design, implementation and delivery. Validated citations and their version associations, integrated backend APIs with UI5, and supported version selection and filtering by change category.',
+  '以上为个人工作经历的概述。企业项目的实现与内部资料不在此公开。': 'These descriptions summarize my professional work. Company implementations and internal materials are not published here.',
+  '从企业软件到 AI 应用，我一直在做一件事——把复杂的问题拆解成可以实现、验证和迭代的系统。': 'From enterprise software to AI applications, I break complex problems into systems that can be built, tested and improved.',
+  '如今，我把更多精力放在 Agent 记忆、信息表示与多模态理解，连接研究探索与工程实践。': 'Today, I focus on agent memory, information representation and multimodal understanding, connecting research exploration with engineering practice.',
+  '2024.04 — 至今': 'Apr 2024 — Present', 'TPM AI 负责人 · 上海': 'TPM AI Lead · Shanghai',
+  '主导 AI 功能设计、核心实现与产品集成。': 'Leading AI feature design, core implementation and product integration.',
+  '2020.04 — 2024.03': 'Apr 2020 — Mar 2024', '后端开发工程师 · 上海': 'Backend Engineer · Shanghai',
+  '主导 Native SACM 数据迁移框架，处理依赖、并发与数据一致性。': 'Led the Native SACM data migration framework, handling dependencies, concurrency and data consistency.',
+  '2015.09 — 2019.07': 'Sep 2015 — Jul 2019', '江西理工大学': 'Jiangxi University of Science and Technology', '软件工程 · 工学学士': 'B.Eng. in Software Engineering',
+  '阿里云大模型高级工程师 ACP': 'Alibaba Cloud ACP · Large Model Engineer', '认证成绩 92 / 100': 'Certification score 92 / 100',
+  '欢迎交流 Agent 记忆、多模态研究与 AI 工程实践。': 'Let’s talk about agent memory, multimodal research and AI engineering.',
+  '复制': 'Copy', '回到顶部 ↑': 'Back to top ↑'
+};
+const attributes = {
+  '主导航': 'Main navigation', 'Jialei Liu 首页': 'Jialei Liu home',
+  '记忆、上下文与推理的抽象视觉图': 'Abstract illustration of memory, context and reasoning',
+  '关注领域': 'Current focus', '查看研究领域': 'Explore research', '按项目方向筛选': 'Filter projects',
+  '编程语言': 'Programming languages', '复制 Foxmail 邮箱': 'Copy Foxmail address', '复制 Gmail 邮箱': 'Copy Gmail address'
+};
+
+Object.assign(translations, window.researchTranslations || {});
+const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+const textNodes = [];
+while (walker.nextNode()) {
+  const node = walker.currentNode;
+  if (node.parentElement?.closest('script, style')) continue;
+  const key = node.textContent.trim();
+  if (Object.hasOwn(translations, key)) textNodes.push({ node, original: node.textContent, key });
+}
+const attributeNodes = [...document.querySelectorAll('[aria-label]')].map(node => ({ node, original: node.getAttribute('aria-label') }));
+let language = 'zh';
+const languageButton = document.getElementById('language-toggle');
+function setLanguage(next, persist = true) {
+  language = next;
+  document.documentElement.lang = next === 'en' ? 'en' : 'zh-CN';
+  for (const { node, original, key } of textNodes) node.textContent = next === 'en' ? original.replace(key, translations[key]) : original;
+  if (document.querySelector('.english-name')) document.querySelector('.english-name').textContent = next === 'en' ? '刘佳磊 · Liam' : 'Jialei Liu · Liam';
+  for (const { node, original } of attributeNodes) node.setAttribute('aria-label', next === 'en' ? attributes[original] || original : original);
+  languageButton.textContent = next === 'en' ? '中文' : 'EN';
+  languageButton.setAttribute('aria-label', next === 'en' ? '切换为中文' : 'Switch to English');
+  document.title = next === 'en' ? 'Jialei Liu | AI Engineering & Research' : '刘佳磊 · Jialei Liu | AI Engineering & Research';
+  const pageTitle = document.body.dataset.pageTitle;
+  if (pageTitle) document.title = pageTitle + ' · ' + (next === 'en' ? 'Jialei Liu' : '刘佳磊');
+  const meta = document.querySelector('meta[name=description]');
+  if (meta) meta.content = next === 'en' ? (pageTitle ? pageTitle + ' research notes by Jialei Liu.' : 'Jialei Liu: AI engineering, MemAnno and recursive self-improvement research.') : (pageTitle ? pageTitle + ' · 刘佳磊研究记录。' : '刘佳磊的个人主页。AI 工程、MemAnno 与递归自改进研究。');
+  for (const link of document.querySelectorAll('a[href]')) {
+    const target = new URL(link.getAttribute('href'), location.href);
+    if (target.origin === location.origin && target.pathname.endsWith('.html')) { target.searchParams.set('lang', next); link.href = target.href; }
+  }
+  if (document.getElementById('copy-status')) document.getElementById('copy-status').textContent = '';
+
+  if (persist) {
+    try { localStorage.setItem('jialei-language', next); } catch { /* Private storage can be unavailable. */ }
+    const url = new URL(location.href);
+    url.searchParams.set('lang', next);
+    history.replaceState(null, '', url);
+  }
+}
+languageButton.addEventListener('click', () => setLanguage(language === 'zh' ? 'en' : 'zh'));
+
+for (const button of document.querySelectorAll('.copy-email')) button.addEventListener('click', async () => {
+  const status = document.querySelector('#copy-status');
+  try {
+    if (!navigator.clipboard?.writeText) throw new Error('Clipboard unavailable');
+    await navigator.clipboard.writeText(button.dataset.email);
+    status.textContent = (language === 'en' ? 'Copied ' : '已复制 ') + button.dataset.email;
+  } catch {
+    status.textContent = language === 'en' ? 'Select the address to copy it, or click it to write an email.' : '请选中邮箱地址复制，或点击邮箱直接撰写邮件。';
+  }
+});
+document.querySelector('#year').textContent = String(new Date().getFullYear());
+if ('IntersectionObserver' in window) {
+  const links = [...document.querySelectorAll('.nav-links a')];
+  const observer = new IntersectionObserver(entries => {
+    for (const entry of entries) {
+      if (!entry.isIntersecting) continue;
+      for (const link of links) {
+        if (link.hash === '#' + entry.target.id) link.setAttribute('aria-current', 'location');
+        else link.removeAttribute('aria-current');
+      }
+    }
+  }, { rootMargin: '-15% 0px -65% 0px', threshold: 0 });
+  for (const id of ['home', 'research', 'projects', 'about', 'contact']) { const section = document.getElementById(id); if (section) observer.observe(section); }
+}
+let stored;
+try { stored = localStorage.getItem('jialei-language'); } catch { /* Use the default. */ }
+const requested = new URLSearchParams(location.search).get('lang');
+setLanguage(['zh', 'en'].includes(requested) ? requested : stored === 'en' ? 'en' : 'zh', false);

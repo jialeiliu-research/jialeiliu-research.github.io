@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fafbfe">
+  <title>刘佳磊 · Jialei Liu | AI Engineering & Research</title>
+  <meta name="description" content="刘佳磊的个人主页。AI 工程、MemAnno 与递归自改进研究。">
+  <meta property="og:title" content="刘佳磊 · Jialei Liu">
+  <meta property="og:description" content="刘佳磊的个人主页，分享 MemAnno、递归自改进研究与 AI 工程项目。">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="design.css">
+  <script defer src="research-content.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳转到正文</a>
+  <header class="site-header">
+    <nav class="nav shell" aria-label="主导航">
+      <a class="wordmark" href="#home" aria-label="Jialei Liu 首页">Liam · Jialei Liu<span class="wordmark-dot">.</span></a>
+      <div class="nav-links"><a href="#research">研究</a><a href="#projects">项目</a><a href="#about">关于</a></div>
+      <div class="nav-end"><button id="language-toggle" class="language-toggle" type="button" aria-label="Switch to English">EN</button><a class="nav-contact" href="#contact">联系我 <span aria-hidden="true">↗</span></a></div>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> AI ENGINEERING & RESEARCH</p>
+        <h1 id="hero-title"><span class="hero-name">刘佳磊</span><span class="english-name">Jialei Liu · Liam</span></h1>
+        <p class="hero-intro">AI Engineer &amp; Researcher</p>
+        <p class="hero-description">在 SAP 负责 TPM AI，研究 Agent 记忆与递归自改进。<br class="desktop-break">把研究中的想法，做成能进入真实工作流的系统。</p>
+        <div class="hero-actions"><a class="button primary" href="#projects">探索我的项目 <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-footnote"><span>上海，中国</span><span class="fine-divider"></span><a href="https://github.com/jialeiliu-research" target="_blank" rel="noopener noreferrer">GitHub / jialeiliu-research <span aria-hidden="true">↗</span></a></div>
+      </div>
+<figure class="portrait"><img src="assets/jialei-liu.png" alt="Jialei Liu" width="222" height="293"></figure>
+    </section>
+
+<section class="section shell" id="research" aria-labelledby="research-title">
+      <div class="section-heading"><div><p class="eyebrow">01 / RESEARCH</p><h2 id="research-title">研究</h2></div><p class="section-intro">我关注信息如何被表达、保留与检索，<br>以及 Agent 如何利用反馈持续改进。</p></div>
+      <div class="research-grid">
+        <article class="research-card memory-card"><div class="memory-visual" aria-hidden="true">
+          <div class="flow-step"><small>01</small><strong>Source</strong></div>
+          <div class="flow-step"><small>02</small><strong>Event cues</strong></div>
+          <div class="flow-step"><small>03</small><strong>Retrieval</strong></div>
+          <span class="flow-caption">Memory with a source.</span>
+        </div><div class="research-copy">
+          <div class="card-top"><span class="pill">长对话记忆</span><span class="subtle-status">在研</span></div>
+          <p class="card-kicker">STRUCTURED MEMORY</p><h3>MemAnno</h3><p class="card-description">为长对话提取独立存储的事件线索，通过混合检索定位相关线索，再回到原始段落回答问题。</p>
+          <details><summary>方法与进展 <span aria-hidden="true">+</span></summary><div class="detail-content">已实现事件线索提取、关键词与向量混合检索，以及候选重排流程，并在 LoCoMo 上开展评估。研究说明包含方法流程和当前评估边界。</div></details>
+          <div class="tags"><span>Event annotation</span><span>Retrieval</span><span>LoCoMo</span></div><a class="text-link internal-link" href="memanno.html">阅读研究说明 <span aria-hidden="true">↗</span></a>
+        </div></article>
+        <article class="research-card rsi-card"><div class="rsi-visual" aria-hidden="true">
+          <div class="flow-step"><small>01</small><strong>Propose</strong></div>
+          <div class="flow-step"><small>02</small><strong>Evaluate</strong></div>
+          <div class="flow-step"><small>03</small><strong>Retain</strong></div>
+          <span class="flow-caption">Learn from feedback.</span>
+        </div><div class="research-copy">
+  <div class="card-top"><span class="pill">递归自改进</span><span class="subtle-status">探索研究</span></div>
+  <p class="card-kicker">RECURSIVE SELF-IMPROVEMENT</p><h3>RSI</h3><p class="card-description">探索 Agent 如何利用任务反馈改进记忆结构，以及如何验证候选修改在后续任务中的效果。</p>
+  <details><summary>方法与进展 <span aria-hidden="true">+</span></summary><div class="detail-content">已实现 MemAnno 增量 Schema 自改进原型，并探索用 Lean 检查候选策略的数学条件。当前试验尚未显示动态 Schema 稳定优于原基线。</div></details>
+  <div class="tags"><span>Feedback</span><span>Memory schema</span><span>Evaluation</span></div><a class="text-link internal-link" href="rsi.html">阅读研究说明 <span aria-hidden="true">↗</span></a>
+</div></article>
+      </div>
+    </section>
+
+    <section class="projects-section" id="projects" aria-labelledby="projects-title"><div class="shell section">
+      <div class="section-heading"><div><p class="eyebrow">02 / SELECTED WORK</p><h2 id="projects-title">项目</h2></div><p class="section-intro">主导设计、实现与交付。<br>关注模型输出之后的校验、集成与使用体验。</p></div>
+      <div class="projects-grid">
+        <article class="project-card" data-category="analysis"><div class="project-meta"><span class="project-number">01</span><span>DIAGNOSIS</span></div><h3>B2B 报文诊断助手</h3><p>让复杂的报文错误变得可理解。结合结构解析、规则与模型分析，辅助定位问题并组织排查建议。</p><details><summary>查看我的工作 <span aria-hidden="true">+</span></summary><div class="detail-content">主导方案设计与实现，接入 SAP Joule。关键工作是从 XML、EDIFACT 和 JSON 报文中保留排查所需的业务字段，结合结构校验与知识检索组织诊断上下文。</div></details><div class="tags"><span>Joule</span><span>LLM</span><span>RAG</span></div></article>
+        <article class="project-card" data-category="agent"><div class="project-meta"><span class="project-number">02</span><span>ONBOARDING</span></div><h3>Trading Partner 接入助手</h3><p>把字段映射、规则校验与修正组织成多步流程，帮助业务配置从生成走向可用。</p><details><summary>查看我的工作 <span aria-hidden="true">+</span></summary><div class="detail-content">主导核心流程设计、实现与集成验证。将 Schema 查询、规则校验与映射导入组织成工具调用流程，对生成的字段映射多轮校验和修正。</div></details><div class="tags"><span>Tool calling</span><span>ReAct</span><span>Validation</span></div></article>
+        <article class="project-card" data-category="agent"><div class="project-meta"><span class="project-number">03</span><span>ACTION</span></div><h3>自然语言批量修改助手</h3><p>从一句需求到可核对的修改方案。通过澄清、预览与确认，将模型规划连接到业务执行。</p><details><summary>查看我的工作 <span aria-hidden="true">+</span></summary><div class="detail-content">主导设计、实现与交付。将逐对象的最终值保存为可预览方案，确认后执行对应方案，并检测规划后的数据变更，保障确认内容与执行内容一致。</div></details><div class="tags"><span>Structured output</span><span>Human review</span></div></article>
+        <article class="project-card" data-category="analysis"><div class="project-meta"><span class="project-number">04</span><span>EVOLUTION</span></div><h3>模板演化分析助手</h3><p>让版本变化有迹可循。以确定性差异作为证据，生成能追溯、可核对的演进解释。</p><details><summary>查看我的工作 <span aria-hidden="true">+</span></summary><div class="detail-content">主导设计、实现与交付。由确定性比较生成证据，校验模型引用及其版本归属，解释失败时保留原始差异。完成后端 API 与 UI5 界面集成。</div></details><div class="tags"><span>Evidence grounding</span><span>UI5</span><span>LLM</span></div></article>
+      </div>
+      <article class="project-card open-source-card" data-category="agent"><div class="project-meta"><span class="project-number">05</span><span>OPEN SOURCE</span></div><h3>InboxButler</h3><p>从自己的邮件整理流程出发，构建 Gmail 邮箱管家：分类邮件、提取原文简报，确认后执行可核验的操作。</p><details><summary>查看我的工作 <span aria-hidden="true">+</span></summary><div class="detail-content">独立设计并实现 MCP 认证辅助、分类与证据校验、确认计划及执行核验。当前公开版本提供基础流程与模拟演示；后续优化模型接入、评估和真实 Gmail 集成。</div></details><div class="tags"><span>Python</span><span>MCP</span><span>Gmail</span><span>MIT</span></div><a class="text-link" href="https://github.com/jialeiliu-research/inbox-butler" target="_blank" rel="noopener noreferrer">查看开源项目 <span aria-hidden="true">↗</span></a></article>
+      <p class="project-note">前四项为个人工作经历的概述，企业实现与内部资料不公开。InboxButler 为个人开源项目。</p>
+    </div></section>
+
+    <section class="section shell about-section" id="about" aria-labelledby="about-title">
+      <div class="about-intro"><p class="eyebrow">03 / ABOUT ME</p><h2 id="about-title">关于我</h2><p>从企业软件到 AI 应用，我一直在做一件事——把复杂的问题拆解成可以实现、验证和迭代的系统。</p><p>如今，我把更多精力放在 Agent 记忆、信息表示与递归自改进，连接研究探索与工程实践。</p><div class="language-list" aria-label="编程语言"><span>Python</span><span>Rust</span><span>Java</span><span>JavaScript</span></div></div>
+      <div class="about-details"><div class="timeline"><article class="timeline-item"><span class="timeline-date">2024.04 — 至今</span><h3>SAP Labs China</h3><p>TPM AI 负责人 · 上海</p><p class="timeline-description">主导 AI 功能设计、核心实现与产品集成。</p></article><article class="timeline-item"><span class="timeline-date">2020.04 — 2024.03</span><h3>OpenText</h3><p>后端开发工程师 · 上海</p><p class="timeline-description">主导 Native SACM 数据迁移框架，处理依赖、并发与数据一致性。</p></article><article class="timeline-item"><span class="timeline-date">2015.09 — 2019.07</span><h3>江西理工大学</h3><p>软件工程 · 工学学士</p></article></div><div class="credential"><div><strong>阿里云大模型高级工程师 ACP</strong><p>认证成绩 92 / 100</p></div></div></div>
+    </section>
+
+    <section class="contact-section shell" id="contact" aria-labelledby="contact-title"><div class="contact-glow" aria-hidden="true"></div><div class="contact-copy"><p class="eyebrow">LET’S CONNECT</p><h2 id="contact-title">联系</h2><p>欢迎交流 Agent 记忆、递归自改进与 AI 工程实践。</p></div><div class="contact-links"><div class="email-row"><a href="mailto:jialei.liu@foxmail.com">jialei.liu@foxmail.com <span aria-hidden="true">↗</span></a><button type="button" class="copy-email" data-email="jialei.liu@foxmail.com" aria-label="复制 Foxmail 邮箱">复制</button></div><div class="email-row"><a href="mailto:jialei.liu.sh@gmail.com">jialei.liu.sh@gmail.com <span aria-hidden="true">↗</span></a><button type="button" class="copy-email" data-email="jialei.liu.sh@gmail.com" aria-label="复制 Gmail 邮箱">复制</button></div><a class="github-contact" href="https://github.com/jialeiliu-research" target="_blank" rel="noopener noreferrer">GitHub <span>jialeiliu-research ↗</span></a><p id="copy-status" role="status" aria-live="polite"></p></div></section>
+  </main>
+  <footer class="site-footer shell"><a class="wordmark" href="#home">Liam · Jialei Liu<span class="wordmark-dot">.</span></a><p>© <span id="year">2026</span> Jialei Liu</p><a href="#home">回到顶部 ↑</a></footer>
+</body>
+</html>
