@@ -1,4 +1,6 @@
 const translations = {
+  '经历': 'Experience', '工作经历': 'Work experience', '开源项目': 'Open-source projects',
+  '企业代表项目': 'Selected professional projects', '研究兴趣': 'Research interests', '教育与认证': 'Education & certification',
   '从自己的邮件整理流程出发，构建 Gmail 邮箱管家：分类邮件、提取原文简报，确认后执行可核验的操作。': 'A Gmail inbox organizer built from my own workflow: classify mail, extract source-grounded briefings, and execute reviewed, verifiable actions.',
   '独立设计并实现 MCP 认证辅助、分类与证据校验、确认计划及执行核验。当前公开版本提供基础流程与模拟演示；后续优化模型接入、评估和真实 Gmail 集成。': 'Independently designed and implemented MCP authentication helpers, classification and evidence validation, reviewed plans, and execution verification. The public version provides a basic workflow and synthetic demo; model integration, evaluation, and live Gmail integration are follow-up work.',
   '查看开源项目': 'View open-source project',
@@ -117,7 +119,7 @@ if ('IntersectionObserver' in window) {
       }
     }
   }, { rootMargin: '-15% 0px -65% 0px', threshold: 0 });
-  for (const id of ['home', 'research', 'projects', 'about', 'contact']) { const section = document.getElementById(id); if (section) observer.observe(section); }
+  for (const id of ['home', 'experience', 'projects', 'professional-work', 'research', 'about', 'contact']) { const section = document.getElementById(id); if (section) observer.observe(section); }
 }
 let stored;
 try { stored = localStorage.getItem('jialei-language'); } catch { /* Use the default. */ }
