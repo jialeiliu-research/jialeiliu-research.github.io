@@ -1,4 +1,11 @@
 const translations = {
+  "负责 Native SACM 迁移与联邦数据访问的核心实现，独立完成数据迁移模块及启用后的跨系统增删查改。": "Owned the core implementation of Native SACM migration and federated data access, independently delivering the migration module and post-enablement cross-system CRUD.",
+  "Native SACM：数据迁移与联邦访问": "Native SACM: data migration and federated access",
+  "覆盖 SMAX 与 UCMDB 从启用迁移到日常运行的对象生命周期：创建、查询、更新和删除。": "Covered the object lifecycle across SMAX and UCMDB, from enablement migration to day-to-day creation, querying, updating and deletion.",
+  "迁移难点": "Migration challenges",
+  "需要协调对象依赖、处理并发并维护数据一致性，让存量数据及关联关系衔接到新的集成模式。": "Coordinating object dependencies, handling concurrency and maintaining data consistency so existing records and relationships fit the new integration model.",
+  "联邦读写难点": "Federated CRUD challenges",
+  "操作跨越两套产品的数据模型和属性来源，需要让对象关系与操作结果在业务使用中保持一致。": "Operations span two products with different data models and attribute sources, requiring object relationships and operation results to remain consistent for business use.",
   '独立实现 Native SACM 数据迁移模块，并负责启用后 SMAX 与 UCMDB 的联邦增删查改能力。': 'Independently implemented the Native SACM migration module and the federated CRUD capabilities between SMAX and UCMDB after enablement.',
   '独立完成启用迁移模块，以及启用后 SMAX 与 UCMDB 跨系统对象的创建、查询、更新和删除。这里的联邦访问不等于在两边完整复制所有数据。': 'Independently implemented the enablement migration module and post-enablement object creation, querying, updating and deletion across SMAX and UCMDB. Federated access does not mean keeping a full copy of all data in both systems.',
   '在 SAP 负责 TPM AI，主导 AI 功能设计、核心开发与产品集成。': 'I lead TPM AI at SAP, from AI feature design and core development to product integration.',

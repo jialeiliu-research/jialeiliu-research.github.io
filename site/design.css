@@ -138,6 +138,10 @@ details[open] summary span { transform: rotate(45deg); }
 .timeline-item h3 { font-size: 18px; font-weight: 600; line-height: 1.5; margin: 7px 0 5px; }
 .timeline-item p { color: var(--body); font-size: 14px; line-height: 1.8; margin-bottom: 4px; }
 .timeline-item .timeline-description { font-size: 13px; }
+.experience-contribution { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--line); }
+.experience-contribution h4 { margin: 0 0 10px; font-size: 15px; font-weight: 600; line-height: 1.6; }
+.experience-contribution p { font-size: 13px; margin-bottom: 10px; }
+.experience-contribution strong { display: block; color: var(--ink); font-weight: 600; margin-bottom: 3px; }
 .credential { display: flex; align-items: center; gap: 13px; margin-top: 25px; padding: 16px 18px; background: #f5f7fb; border-radius: 12px; }
 .credential-icon { font-size: 25px; color: #7289b0; }
 .credential strong { color: #475b7b; font-size: 13px; font-weight: 500; }
