@@ -1,0 +1,29 @@
+{
+  "description": "Public project interface previews. All examples use invented data; none are private session or mailbox captures.",
+  "previews": [
+    {
+      "file": "selfos-preview.png",
+      "project": "SelfOS",
+      "kind": "Packaged UI with invented data and simulated API responses",
+      "source": "https://github.com/jialeiliu-research/SelfOS/blob/main/docs/images/knowledge-search.png",
+      "sourceSha256": "17649056ebcdfa87c8d29e23287c1a38f9defdf0544d77e1bbc192fe41436ddb",
+      "sha256": "17649056ebcdfa87c8d29e23287c1a38f9defdf0544d77e1bbc192fe41436ddb"
+    },
+    {
+      "file": "agent-team-preview.png",
+      "project": "Agent Team Manager",
+      "kind": "Rasterized existing public diagram generated from the built-in synthetic team demo; not live agent execution",
+      "source": "https://github.com/jialeiliu-research/agent-team-manager/blob/main/docs/images/team-demo.svg",
+      "sourceSha256": "c3cc381b5fa5e1ba09c673a14f34ffd229d67c0e3bd1744c7530af5008d08195",
+      "sha256": "bbf995d26912e5fdc65ecc2e40784f22f6cdd0fd091c0559c71d44107e2c0bfe"
+    },
+    {
+      "file": "inbox-butler-preview.png",
+      "project": "InboxButler",
+      "kind": "Presentation of unchanged source excerpts and execution counts from the real built-in synthetic demo; no Gmail or model calls",
+      "source": "https://github.com/jialeiliu-research/inbox-butler/blob/main/examples/mailbox.json",
+      "sourceSha256": "ec8b1916c1a959ef7e67a2e58917c1892e6ebbfeca26dbe4aafd0e8e345afe2d",
+      "sha256": "ed63a079cd83e019fa96038435d400dcd1ea255ae9622245f87c8c9d1b6306ec"
+    }
+  ]
+}

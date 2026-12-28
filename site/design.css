@@ -47,6 +47,7 @@ h1 { font-size: clamp(43px, 4.6vw, 60px); font-weight: 650; line-height: 1.2; le
 h1 .english-name { display: block; font-size: 26px; font-weight: 500; line-height: 1.4; letter-spacing: -.4px; color: #405574; margin-top: 10px; }
 .hero-intro { font-size: 18px; font-weight: 500; line-height: 1.6; color: #405574; margin-top: 22px; }
 .hero-description { font-size: 16px; line-height: 1.9; color: var(--body); margin-top: 17px; max-width: 610px; }
+.hero-research { font-size: 14px; line-height: 1.85; color: var(--muted); margin-top: 12px; max-width: 610px; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
 .button { display: inline-flex; align-items: center; justify-content: center; gap: 18px; min-height: 46px; padding: 11px 20px; border: 1px solid transparent; border-radius: 12px; font-size: 14px; font-weight: 500; transition: background .2s, box-shadow .2s; }
 .primary { background: #253348; color: #fff; box-shadow: 0 4px 10px #2331470d; }
@@ -105,6 +106,16 @@ details[open] summary span { transform: rotate(45deg); }
 .project-card .tags span { background: #f3f5f9; }
 .project-note { color: var(--muted); font-size: 12px; line-height: 1.8; margin-top: 22px; }
 .open-source-card { background: #fff; }
+.open-source-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
+.open-source-card { display: flex; flex-direction: column; padding: 22px; }
+.open-source-card .text-link { margin-top: auto; padding-top: 12px; }
+.project-preview { margin-block: 6px 16px; }
+.project-preview a { display: block; aspect-ratio: 16 / 10; overflow: hidden; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.project-preview img { width: 100%; height: 100%; object-fit: contain; }
+.project-preview figcaption { font-size: 11px; line-height: 1.6; color: var(--muted); padding-top: 8px; min-height: 27px; }
+.open-source-card .project-design { font-size: 14px; line-height: 1.8; margin-bottom: 18px; }
+.project-design strong { display: block; font-size: 12px; font-weight: 600; color: #405574; margin-bottom: 4px; }
+.project-note a { margin-left: 6px; text-decoration: underline; text-underline-offset: 3px; }
 
 /* Experience and contact remain light, without another wall of cards. */
 .experience-section { padding-block: 28px 38px; }
@@ -174,6 +185,7 @@ details[open] summary span { transform: rotate(45deg); }
   .portrait img { width: 176px; height: 220px; }
   .research-card { grid-template-columns: 176px minmax(0,1fr); gap: 25px; padding: 24px; }
   .about-section { gap: 42px; }
+  .open-source-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .contact-section { gap: 30px; padding: 30px; }
   .email-row>a { font-size: 13px; }
 }
@@ -223,7 +235,7 @@ details[open] summary span { transform: rotate(45deg); }
   .portrait { grid-column: 2; grid-row: 1/4; align-self: center; padding: 7px; border-radius: 16px; }
   .portrait img { width: 84px; height: 111px; border-radius: 10px; }
   .portrait figcaption { display: none; }
-  .hero-description, .hero-actions, .hero-footnote { grid-column: 1/-1; }
+  .hero-description, .hero-research, .hero-actions, .hero-footnote { grid-column: 1/-1; }
   .hero-description { margin-top: 24px; font-size: 16px; line-height: 1.85; }
   .hero-actions { margin-top: 24px; gap: 10px; }
   .button { font-size: 13px; padding-inline: 16px; gap: 12px; }
