@@ -1,4 +1,5 @@
 const translations = {
+  "查看证书（脱敏副本）": "View certificate (redacted copy)",
   "查看研究问题与进展": "Explore research questions and progress",
   "我把真实系统中的问题转成可以检验的研究问题，用实验和可追溯的证据区分有希望的想法与已经验证的结果。": "I turn problems from real systems into research questions that can be tested, using experiments and traceable evidence to distinguish promising ideas from verified results.",
   "抽象工作流程": "Abstract workflow",
