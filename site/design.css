@@ -104,7 +104,10 @@ details[open] summary span { transform: rotate(45deg); }
 .project-card>p { color: var(--body); font-size: 15px; line-height: 1.85; margin-bottom: 18px; }
 .project-card .tags span { background: #f3f5f9; }
 .project-note { color: var(--muted); font-size: 12px; line-height: 1.8; margin-top: 22px; }
-.open-source-card { margin-top: 20px; background: linear-gradient(110deg,#f0f5fd,#fff); }
+.open-source-heading { margin-top: 36px; margin-bottom: 20px; }
+.open-source-heading h3 { font-size: 20px; margin-bottom: 8px; }
+.open-source-heading p { color: var(--body); font-size: 15px; line-height: 1.85; }
+.open-source-card { background: #fff; }
 
 /* Experience and contact remain light, without another wall of cards. */
 .about-section { display: grid; grid-template-columns: 1fr 1fr; gap: 72px; border-top: 0; padding-block: 64px; }
