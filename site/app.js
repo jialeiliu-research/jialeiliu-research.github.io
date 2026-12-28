@@ -1,4 +1,6 @@
 const translations = {
+  '独立实现 Native SACM 数据迁移模块，并负责启用后 SMAX 与 UCMDB 的联邦增删查改能力。': 'Independently implemented the Native SACM migration module and the federated CRUD capabilities between SMAX and UCMDB after enablement.',
+  '独立完成启用迁移模块，以及启用后 SMAX 与 UCMDB 跨系统对象的创建、查询、更新和删除。这里的联邦访问不等于在两边完整复制所有数据。': 'Independently implemented the enablement migration module and post-enablement object creation, querying, updating and deletion across SMAX and UCMDB. Federated access does not mean keeping a full copy of all data in both systems.',
   '在 SAP 负责 TPM AI，主导 AI 功能设计、核心开发与产品集成。': 'I lead TPM AI at SAP, from AI feature design and core development to product integration.',
   '研究方面，探索 Agent 记忆与递归自改进；已实现原型并开展评估，仍在检验方法的效果。': 'My research explores agent memory and recursive self-improvement. I have built prototypes and run evaluations, and am still testing their effectiveness.',
   '真实界面 · 合成数据': 'Real interface · Synthetic data', '脚本生成 · 合成任务': 'Script-generated · Synthetic tasks', '内置演示 · 合成邮件': 'Built-in demo · Synthetic mail',
