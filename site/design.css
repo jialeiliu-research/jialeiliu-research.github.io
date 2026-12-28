@@ -305,3 +305,16 @@ details[open] summary span { transform: rotate(45deg); }
   .contact-section { background: white; margin-block: 20px; }
   .projects-section { background: white; }
 }
+
+.application-flow-figure { margin: 0 0 18px; }
+.application-flow-figure figcaption { font-size: 11px; color: var(--muted); margin-bottom: 8px; }
+.application-flow { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(5,minmax(0,1fr)); gap: 6px; }
+.application-flow li { padding: 8px 6px; border: 1px solid var(--line); border-radius: 8px; font-size: 11px; line-height: 1.5; overflow-wrap: anywhere; }
+.application-flow .flow-index { display: block; color: var(--muted); margin-bottom: 4px; }
+.research-evidence { margin: 18px 0 28px; }
+.research-evidence div { padding: 14px 0; border-bottom: 1px solid var(--line); }
+.research-evidence dt { font-weight: 600; margin-bottom: 5px; }
+.research-evidence dd { margin: 0; color: var(--body); }
+@media(max-width:760px) { .application-flow { grid-template-columns: 1fr; } .application-flow li { display: flex; gap: 12px; } .application-flow .flow-index { margin-bottom: 0; } }
+.hero-actions { flex-wrap: wrap; }
+.hero-actions .text-link { margin-top: 0; max-width: 100%; font-size: 13px; }
