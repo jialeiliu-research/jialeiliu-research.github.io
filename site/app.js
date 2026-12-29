@@ -1,4 +1,5 @@
 const translations = {
+  '下载网站 PDF': 'Download website PDF',
   "查看证书（脱敏副本）": "View certificate (redacted copy)",
   "查看研究问题与进展": "Explore research questions and progress",
   "我把真实系统中的问题转成可以检验的研究问题，用实验和可追溯的证据区分有希望的想法与已经验证的结果。": "I turn problems from real systems into research questions that can be tested, using experiments and traceable evidence to distinguish promising ideas from verified results.",
@@ -69,7 +70,7 @@ const translations = {
   '我的实现': 'My implementation',
   '以下介绍仅概述我的职责与实现思路，不包含公司源代码或内部资料。': 'These descriptions summarize my responsibilities and implementation approach, without company source code or internal materials.',
   '经历': 'Experience', '工作经历': 'Work experience', '开源项目': 'Open-source projects',
-  '企业代表项目': 'Selected professional projects', '研究兴趣': 'Research interests', '教育与认证': 'Education & certification',
+  '企业代表项目': 'Selected professional projects', '研究工作': 'Research', '教育与认证': 'Education & certification',
   '从自己的邮件整理流程出发，构建 Gmail 邮箱管家：分类邮件、提取原文简报，确认后执行可核验的操作。': 'A Gmail inbox organizer built from my own workflow: classify mail, extract source-grounded briefings, and execute reviewed, verifiable actions.',
   '独立设计并实现 MCP 认证辅助、分类与证据校验、确认计划及执行核验。当前公开版本提供基础流程与模拟演示；后续优化模型接入、评估和真实 Gmail 集成。': 'Independently designed and implemented MCP authentication helpers, classification and evidence validation, reviewed plans, and execution verification. The public version provides a basic workflow and synthetic demo; model integration, evaluation, and live Gmail integration are follow-up work.',
   '查看开源项目': 'View open-source project',
@@ -141,6 +142,11 @@ const languageButton = document.getElementById('language-toggle');
 function setLanguage(next, persist = true) {
   language = next;
   document.documentElement.lang = next === 'en' ? 'en' : 'zh-CN';
+  for (const link of document.querySelectorAll('.site-pdf-download')) {
+    const file = 'Jialei-Liu-Website-' + (next === 'en' ? 'EN' : 'CN') + '.pdf';
+    link.setAttribute('href', 'assets/pdf/' + file);
+    link.setAttribute('download', file);
+  }
   for (const { node, original, key } of textNodes) node.textContent = next === 'en' ? original.replace(key, translations[key]) : original;
   if (document.querySelector('.english-name')) document.querySelector('.english-name').textContent = next === 'en' ? '刘佳磊 · Liam' : 'Jialei Liu · Liam';
   for (const { node, original } of attributeNodes) node.setAttribute('aria-label', next === 'en' ? attributes[original] || original : original);

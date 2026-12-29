@@ -318,3 +318,34 @@ details[open] summary span { transform: rotate(45deg); }
 @media(max-width:760px) { .application-flow { grid-template-columns: 1fr; } .application-flow li { display: flex; gap: 12px; } .application-flow .flow-index { margin-bottom: 0; } }
 .hero-actions { flex-wrap: wrap; }
 .hero-actions .text-link { margin-top: 0; max-width: 100%; font-size: 13px; }
+
+@page { size: A4; margin: 12mm; }
+@media print {
+  html { scroll-behavior: auto; }
+  .hero-actions, .site-footer, .skip-link { display: none; }
+  .hero { grid-template-columns: minmax(0,1fr) 150px; gap: 28px; }
+  .hero-copy { display: block; }
+  .hero h1 { font-size: 36px; }
+  .hero .english-name { font-size: 22px; }
+  .portrait { grid-column: auto; grid-row: auto; padding: 10px; }
+  .portrait img { width: 128px; height: 162px; }
+  .section-heading { break-inside: avoid; break-after: avoid; }
+  h2, h3 { break-after: avoid; }
+  .timeline.experience-timeline { display: block; }
+  .experience-timeline .timeline-item { break-inside: avoid; margin-bottom: 16px; }
+  .hero-description { font-size: 14px; line-height: 1.7; }
+  .hero-research { font-size: 12px; line-height: 1.7; }
+  .open-source-grid, .projects-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .project-card { padding: 16px; }
+  .project-card>p { font-size: 13px; line-height: 1.6; margin-bottom: 12px; }
+  .detail-content { font-size: 12px; line-height: 1.6; }
+  .open-source-card .project-design { font-size: 12px; line-height: 1.6; margin-bottom: 12px; }
+  .card-description { font-size: 14px; line-height: 1.6; }
+  #research, #about, .contact-section { break-inside: avoid; }
+  .about-intro>p:not(.eyebrow) { font-size: 14px; line-height: 1.7; }
+  .project-preview a { max-height: 160px; }
+  .application-flow { grid-template-columns: repeat(5,minmax(0,1fr)); }
+  .application-flow li { display: block; font-size: 9px; padding: 6px 4px; }
+  .application-flow .flow-index { margin-bottom: 4px; }
+  a { overflow-wrap: anywhere; }
+}
