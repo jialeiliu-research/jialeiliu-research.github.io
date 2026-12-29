@@ -2,6 +2,7 @@
 from pathlib import Path
 from hashlib import sha256
 import json
+import unicodedata
 from pypdf import PdfReader
 
 root = Path(__file__).resolve().parent.parent / 'site' / 'assets' / 'pdf'
@@ -20,10 +21,13 @@ for language in ('CN','EN'):
     reader = PdfReader(root / ('Jialei-Liu-Website-' + language + '.pdf'))
     assert len(reader.pages) >= 2, 'Full website PDF is incomplete: ' + language
     text = ''.join(page.extract_text() or '' for page in reader.pages)
-    # PDF extractors may insert line breaks or spaces between CJK glyphs.
-    compact = ''.join(text.split())
+    # CJK fonts may map a glyph to its Unicode compatibility equivalent.
+    # Normalize those equivalents and extractor-added whitespace, not content.
+    compact = ''.join(unicodedata.normalize('NFKC', text).split())
     assert all(''.join(value.split()) in compact for value in required), 'Required content missing: ' + language
-    assert ('尚未显示' in compact if language == 'CN' else 'havenotshown' in compact), 'Research limitation missing'
+    if not ('尚未显示' in compact if language == 'CN' else 'havenotshown' in compact):
+        print('Research-limit extraction diagnostic:', language, repr(text[-2400:]))
+        raise AssertionError('Research limitation missing')
     assert 'JavaScript' in compact and 'Rust' in compact and 'Python' in compact
     images = set()
     for page in reader.pages:

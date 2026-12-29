@@ -37,6 +37,14 @@ jobs:
         run: |
           python -m pip install pypdf==6.1.1
           python scripts/check-site-pdfs.py
+      - name: Retain generated public PDFs for verification
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: website-pdfs
+          path: site/assets/pdf/
+          retention-days: 3
+          if-no-files-found: error
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
