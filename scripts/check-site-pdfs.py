@@ -20,9 +20,11 @@ for language in ('CN','EN'):
     reader = PdfReader(root / ('Jialei-Liu-Website-' + language + '.pdf'))
     assert len(reader.pages) >= 2, 'Full website PDF is incomplete: ' + language
     text = ''.join(page.extract_text() or '' for page in reader.pages)
-    assert all(value in text for value in required), 'Required content missing: ' + language
-    assert ('尚未显示' in text if language == 'CN' else 'have not shown' in text), 'Research limitation missing'
-    assert 'JavaScript' in text and 'Rust' in text and 'Python' in text
+    # PDF extractors may insert line breaks or spaces between CJK glyphs.
+    compact = ''.join(text.split())
+    assert all(''.join(value.split()) in compact for value in required), 'Required content missing: ' + language
+    assert ('尚未显示' in compact if language == 'CN' else 'havenotshown' in compact), 'Research limitation missing'
+    assert 'JavaScript' in compact and 'Rust' in compact and 'Python' in compact
     images = set()
     for page in reader.pages:
         resources = page.get('/Resources', {}).get_object()
