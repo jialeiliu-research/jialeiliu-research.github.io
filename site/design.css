@@ -341,7 +341,9 @@ details[open] summary span { transform: rotate(45deg); }
   .detail-content { font-size: 12px; line-height: 1.6; }
   .open-source-card .project-design { font-size: 12px; line-height: 1.6; margin-bottom: 12px; }
   .card-description { font-size: 14px; line-height: 1.6; }
-  #research, #about, .contact-section { break-inside: avoid; }
+  #about, .contact-section { break-inside: avoid; }
+  .research-grid { display: block; }
+  .research-card { margin-bottom: 20px; }
   .about-intro>p:not(.eyebrow) { font-size: 14px; line-height: 1.7; }
   .project-preview a { max-height: 160px; }
   .application-flow { grid-template-columns: repeat(5,minmax(0,1fr)); }
