@@ -29,9 +29,9 @@
       <div class="hero-copy">
         <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> AI ENGINEERING & RESEARCH</p>
         <h1 id="hero-title"><span class="hero-name">刘佳磊</span><span class="english-name">Jialei Liu · Liam</span></h1>
-        <p class="hero-intro">AI Engineer</p>
-        <p class="hero-description">在 SAP 负责 TPM AI，主导 AI 功能设计、核心开发与产品集成。</p><p class="hero-research">研究方面，探索 Agent 记忆与递归自改进；已实现原型并开展评估，仍在检验方法的效果。</p>
-        <div class="hero-actions"><a class="button primary" href="#projects">探索我的项目 <span aria-hidden="true">↗</span></a><a class="button secondary site-pdf-download" href="assets/pdf/Jialei-Liu-Website-CN.pdf" download="Jialei-Liu-Website-CN.pdf">下载网站 PDF <span aria-hidden="true">↓</span></a><a class="text-link" href="#research">查看研究问题与进展 <span aria-hidden="true">↗</span></a></div>
+        <p class="hero-intro" lang="en">AI Systems Engineer &amp; Independent Researcher</p>
+        <p class="hero-description">在 SAP 负责 TPM AI，主导 AI 功能设计、核心开发与产品集成。</p><p class="hero-research">我研究 Agent 如何从长对话中保留并找到有用信息，以及如何通过反馈改进行为。</p>
+        <div class="hero-actions"><a class="button primary" href="#research">查看研究进展 <span aria-hidden="true">↗</span></a><a class="button secondary" href="#projects">探索我的项目 <span aria-hidden="true">↗</span></a><a class="text-link site-pdf-download" href="assets/pdf/Jialei-Liu-Website-CN.pdf" download="Jialei-Liu-Website-CN.pdf">下载网站 PDF <span aria-hidden="true">↓</span></a></div>
         <div class="hero-footnote"><span>上海，中国</span><span class="fine-divider"></span><a href="https://github.com/jialeiliu-research" target="_blank" rel="noopener noreferrer">GitHub / jialeiliu-research <span aria-hidden="true">↗</span></a></div>
       </div>
 <figure class="portrait"><img src="assets/jialei-liu.png" alt="Jialei Liu" width="222" height="293"></figure>
@@ -64,7 +64,7 @@
     </section>
 
 <section class="section shell" id="research" aria-labelledby="research-title">
-      <div class="section-heading"><div><p class="eyebrow">04 / RESEARCH</p><h2 id="research-title">研究工作</h2></div><p class="section-intro">我研究 Agent 如何从长对话中保留并找到有用信息，以及如何通过反馈改进行为。下面介绍这两个方向的方法、原型和评估进展。</p></div>
+      <div class="section-heading"><div><p class="eyebrow">04 / RESEARCH</p><h2 id="research-title">研究方向</h2></div><p class="section-intro">在 SAP 做模板分析时，我要确保模型引用的变更来自正确的版本。用户多次修改计划后，Agent 也面临类似的问题。它怎样找到最新决定的原话？如果找错了，下次能否根据反馈做得更好？</p></div>
       <div class="research-grid">
         <article class="research-card memory-card"><div class="memory-visual" aria-hidden="true">
           <div class="flow-step"><small>01</small><strong>Source</strong></div>
@@ -73,7 +73,7 @@
           <span class="flow-caption">Memory with a source.</span>
         </div><div class="research-copy">
           <div class="card-top"><span class="pill">长对话记忆</span><span class="subtle-status">原型 · LoCoMo 评估</span></div>
-          <p class="card-kicker">STRUCTURED MEMORY</p><h3>MemAnno</h3><p class="card-description">为长对话提取独立存储的事件线索，通过混合检索定位相关线索，再回到原始段落回答问题。</p>
+          <p class="card-kicker">STRUCTURED MEMORY</p><h3>MemAnno</h3><p class="card-description">MemAnno 把长对话中的事件、时间和地点编成索引。Agent 先查找线索，再读原文回答问题。</p>
           <details><summary>方法与进展 <span aria-hidden="true">+</span></summary><div class="detail-content">已实现事件线索提取、关键词与向量混合检索，以及候选重排流程，并在 LoCoMo 上开展评估。研究说明包含方法流程和当前评估边界。</div></details>
           <div class="tags"><span>Event annotation</span><span>Retrieval</span><span>LoCoMo</span></div><a class="text-link internal-link" href="memanno.html">阅读研究说明 <span aria-hidden="true">↗</span></a>
         </div></article>
@@ -85,7 +85,8 @@
         </div><div class="research-copy">
   <div class="card-top"><span class="pill">递归自改进</span><span class="subtle-status">原型 · 探索</span></div>
   <p class="card-kicker">RECURSIVE SELF-IMPROVEMENT</p><h3>RSI</h3><p class="card-description">探索 Agent 如何利用任务反馈改进记忆结构，以及如何验证候选修改在后续任务中的效果。</p>
-  <details><summary>方法与进展 <span aria-hidden="true">+</span></summary><div class="detail-content">已实现 MemAnno 增量 Schema 自改进原型，并探索用 Lean 检查候选策略的数学条件。当前试验尚未显示动态 Schema 稳定优于原基线。</div></details>
+  <p class="rsi-finding">当前试验尚未显示动态 Schema 稳定优于原基线。</p>
+  <details><summary>方法与进展 <span aria-hidden="true">+</span></summary><div class="detail-content">已实现 MemAnno 增量 Schema 自改进原型，并探索用 Lean 检查候选策略的数学条件。</div></details>
   <div class="tags"><span>Feedback</span><span>Memory schema</span><span>Evaluation</span></div><a class="text-link internal-link" href="rsi.html">阅读研究说明 <span aria-hidden="true">↗</span></a>
 </div></article>
       </div>
