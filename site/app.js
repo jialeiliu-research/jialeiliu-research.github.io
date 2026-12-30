@@ -1,4 +1,22 @@
 const translations = {
+  '交流': 'Talks',
+  '技术咨询': 'Technical Consulting',
+  '渺知科技 · 项目制 AI 咨询': 'Miaozhi Technology · AI Consulting',
+  'ECA × AI：工业检测产品规划': 'ECA × AI: Industrial Inspection Product Strategy',
+  '独立完成并交付 23 页产品构想与交互式演示，围绕 ECA 的设置、标定、采集和分析流程，规划 AI 能力的接入方向。': 'Authored and delivered a 23-slide product concept and interactive presentation, mapping AI capabilities onto ECA configuration, calibration, acquisition and analysis workflows.',
+  '方案与交付': 'Proposal and Deliverables',
+  '规划配置助手、检测复核、批次洞察与知识助手四类能力，涵盖照片与涡流信号联合复核、专家案例与工艺文档检索，以及报告辅助。': 'Proposed four capabilities: configuration assistance, inspection review, batch insights and knowledge assistance, covering image–eddy-current signal review, expert-case and process-document retrieval, and reporting assistance.',
+  '梳理数据与接口前置条件、人工复核机制和分阶段 PoC 验证路线，并讨论 VLM 辅助视觉理解与 VLA 自适应补拍的远期方向。': 'Outlined data and interface requirements, human review and staged PoC validation, and explored VLM-assisted visual understanding and a longer-term VLA direction for adaptive image capture.',
+  '已交付咨询方案与产品构想演示；所述 AI 功能处于方案阶段。': 'Delivered the consulting proposal and concept presentation. The proposed AI capabilities remain at the planning stage.',
+  '工作流分析': 'Workflow Analysis',
+  '设置 · 标定 · 采集 · 分析': 'Configuration · Calibration · Acquisition · Analysis',
+  'AI 能力映射': 'AI Capability Mapping',
+  '配置 · 复核 · 洞察 · 知识': 'Configuration · Review · Insights · Knowledge',
+  '验证路线': 'Validation Roadmap',
+  '数据条件 · 人工复核 · PoC': 'Data Requirements · Human Review · PoC',
+  '活动与交流': 'Talks and Events',
+  'SAP d-com China · 2026.06.11': 'SAP d-com China · June 11, 2026',
+  '在 SAP d-com China 担任 Speaker，分享 AI 错误消息解读方案。': 'Speaker at SAP d-com China, presenting an AI solution for interpreting error messages.',
   '下载网站 PDF': 'Download website PDF',
   "查看证书（脱敏副本）": "View certificate (redacted copy)",
   "查看研究问题与进展": "Explore research questions and progress",
@@ -122,6 +140,7 @@ const translations = {
   '复制': 'Copy', '回到顶部 ↑': 'Back to top ↑'
 };
 const attributes = {
+  '咨询方案流程': 'Consulting workflow',
   '主导航': 'Main navigation', 'Jialei Liu 首页': 'Jialei Liu home',
   '记忆、上下文与推理的抽象视觉图': 'Abstract illustration of memory, context and reasoning',
   '关注领域': 'Current focus', '查看研究领域': 'Explore research', '按项目方向筛选': 'Filter projects',
@@ -195,7 +214,7 @@ if ('IntersectionObserver' in window) {
       }
     }
   }, { rootMargin: '-15% 0px -65% 0px', threshold: 0 });
-  for (const id of ['home', 'experience', 'projects', 'professional-work', 'research', 'about', 'contact']) { const section = document.getElementById(id); if (section) observer.observe(section); }
+  for (const id of ['home', 'experience', 'projects', 'professional-work', 'research', 'activities', 'about', 'contact']) { const section = document.getElementById(id); if (section) observer.observe(section); }
 }
 let stored;
 try { stored = localStorage.getItem('jialei-language'); } catch { /* Use the default. */ }

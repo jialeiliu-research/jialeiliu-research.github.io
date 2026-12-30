@@ -9,7 +9,7 @@ import {chromium} from 'playwright';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const site = path.join(root, 'site');
 const output = path.join(site, 'assets', 'pdf');
-const sources = ['index.html','app.js','design.css','research-content.js','assets/jialei-liu.png','assets/selfos-preview.png','assets/agent-team-preview.png','assets/inbox-butler-preview.png','assets/project-previews.json'];
+const sources = ['index.html','app.js','design.css','research-content.js','assets/jialei-liu.png','assets/selfos-preview.png','assets/agent-team-preview.png','assets/inbox-butler-preview.png','assets/project-previews.json','assets/sap-dcom-ai-speaker-20260611.png'];
 const hashes = {};
 for (const file of sources) hashes[file] = createHash('sha256').update(await fs.readFile(path.join(site,file))).digest('hex');
 await fs.mkdir(output,{recursive:true});
@@ -18,7 +18,7 @@ const server = http.createServer(async (request,response) => {
     const pathname = decodeURIComponent(new URL(request.url,'http://local.test').pathname);
     const file = path.resolve(site, pathname==='/'?'index.html':pathname.slice(1));
     if (!file.startsWith(site+path.sep)) { response.writeHead(403); response.end(); return; }
-    const types = {'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.png':'image/png','.svg':'image/svg+xml','.pdf':'application/pdf'};
+    const types = {'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.png':'image/png','.jpg':'image/jpeg','.svg':'image/svg+xml','.pdf':'application/pdf'};
     const bytes = await fs.readFile(file);
     response.writeHead(200,{'Content-Type':types[path.extname(file)]||'application/octet-stream'});
     response.end(bytes);

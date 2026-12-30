@@ -351,3 +351,28 @@ details[open] summary span { transform: rotate(45deg); }
   .application-flow .flow-index { margin-bottom: 4px; }
   a { overflow-wrap: anywhere; }
 }
+.consulting-section { padding-top: 0; }
+.consulting-copy .card-kicker, .talk-copy .card-kicker { display: block; margin-bottom: 10px; color: var(--muted); font-size: 11px; line-height: 1.6; letter-spacing: .04em; }
+.consulting-card, .talk-card { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 42px; padding: 32px; border: 1px solid var(--line); border-radius: 24px; }
+.consulting-copy h3, .talk-copy h3 { font-size: 26px; line-height: 1.35; letter-spacing: -.6px; margin-bottom: 18px; }
+.consulting-copy>p:not(.card-kicker), .talk-copy>p:not(.card-kicker) { color: var(--body); line-height: 1.85; margin-bottom: 22px; }
+.consulting-flow { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; justify-content: center; gap: 18px; }
+.consulting-flow li { padding: 16px 20px; border-radius: 12px; background: var(--surface); }
+.consulting-flow li>span { color: var(--blue); font-size: 11px; margin-right: 14px; }
+.consulting-flow strong { font-size: 15px; font-weight: 600; }
+.consulting-flow p { font-size: 12px; color: var(--muted); margin-top: 6px; }
+.talk-card { grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); align-items: center; }
+.talk-photo img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center; border-radius: 16px; }
+.talk-photo figcaption { font-size: 12px; color: var(--muted); margin-top: 12px; }
+@media (max-width: 760px) {
+  .consulting-card, .talk-card { grid-template-columns: 1fr; gap: 24px; padding: 22px; }
+  .talk-photo { max-width: 420px; width: 100%; margin-inline: auto; }
+  .consulting-copy h3, .talk-copy h3 { font-size: 23px; }
+  .nav-links { gap: 14px; }
+}
+@media print {
+  .consulting-card, .talk-card { break-inside: avoid; padding: 18px; gap: 24px; }
+  .talk-card { grid-template-columns: 160px minmax(0,1fr); }
+  .consulting-copy h3, .talk-copy h3 { font-size: 20px; }
+  .consulting-copy>p:not(.card-kicker), .talk-copy>p:not(.card-kicker) { font-size: 13px; }
+}

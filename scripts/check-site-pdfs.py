@@ -8,7 +8,7 @@ from pypdf import PdfReader
 root = Path(__file__).resolve().parent.parent / 'site' / 'assets' / 'pdf'
 manifest = json.loads((root / 'manifest.json').read_text(encoding='utf-8'))
 source_files = {'index.html','app.js','design.css','research-content.js','assets/jialei-liu.png',
-                'assets/selfos-preview.png','assets/agent-team-preview.png','assets/inbox-butler-preview.png','assets/project-previews.json'}
+                'assets/selfos-preview.png','assets/agent-team-preview.png','assets/inbox-butler-preview.png','assets/project-previews.json','assets/sap-dcom-ai-speaker-20260611.png'}
 assert set(manifest['sourceSha256']) == source_files, 'Incomplete source manifest'
 for file, digest in manifest['sourceSha256'].items():
     assert sha256((root.parent.parent / file).read_bytes()).hexdigest() == digest, 'Stale source: ' + file
@@ -16,7 +16,7 @@ assert {pdf['file'] for pdf in manifest['pdfs']} == {'Jialei-Liu-Website-CN.pdf'
 for pdf in manifest['pdfs']:
     assert sha256((root / pdf['file']).read_bytes()).hexdigest() == pdf['sha256'], 'PDF digest mismatch'
 required = ['SAP Labs China','OpenText','SelfOS','Agent Team Manager','InboxButler',
-            'MemAnno','RSI','jialei.liu@foxmail.com','jialei.liu.sh@gmail.com']
+            'MemAnno','RSI','ECA','Error Message Interpret Solution','jialei.liu@foxmail.com','jialei.liu.sh@gmail.com']
 for language in ('CN','EN'):
     reader = PdfReader(root / ('Jialei-Liu-Website-' + language + '.pdf'))
     assert len(reader.pages) >= 2, 'Full website PDF is incomplete: ' + language
