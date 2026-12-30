@@ -1,4 +1,11 @@
 const translations = {
+  "返回项目": "Back to Projects",
+  "主页中的项目预览均使用合成数据，不包含私人对话或真实邮箱内容。": "All homepage project previews use synthetic data and contain no private conversations or real mailbox content.",
+  "使用 SelfOS 的打包界面，采用虚构数据与模拟 API 响应。": "The packaged SelfOS interface with invented data and simulated API responses.",
+  "由公开的合成团队演示流程图生成，展示任务协作结构。": "Generated from the public synthetic team-demo diagram to illustrate task collaboration.",
+  "展示内置合成演示的邮件摘录与执行计数。": "Excerpts and execution counts from the built-in synthetic mail demo.",
+  "查看原始来源": "View Original Source",
+  "下载来源数据（JSON）": "Download Source Data (JSON)",
   "TPM AI：Agent 工作流与产品交付": "TPM AI: Agent Workflows and Product Delivery",
   "覆盖 B2B 报文诊断、Trading Partner 接入、自然语言批量修改与模板演化分析四类场景。": "Cover four scenarios: B2B message diagnosis, trading partner onboarding, natural-language batch updates and template evolution analysis.",
   "核心 AI 设计": "Core AI Design",
@@ -180,7 +187,7 @@ function setLanguage(next, persist = true) {
   languageButton.setAttribute('aria-label', next === 'en' ? '切换为中文' : 'Switch to English');
   document.title = next === 'en' ? 'Jialei Liu | AI Engineering & Research' : '刘佳磊 · Jialei Liu | AI Engineering & Research';
   const pageTitle = document.body.dataset.pageTitle;
-  if (pageTitle) document.title = pageTitle + ' · ' + (next === 'en' ? 'Jialei Liu' : '刘佳磊');
+  if (pageTitle) document.title = (next === 'en' ? translations[pageTitle] || pageTitle : pageTitle) + ' · ' + (next === 'en' ? 'Jialei Liu' : '刘佳磊');
   const meta = document.querySelector('meta[name=description]');
   if (meta) meta.content = next === 'en' ? (pageTitle ? pageTitle + ' research notes by Jialei Liu.' : 'Jialei Liu: AI engineering, MemAnno and recursive self-improvement research.') : (pageTitle ? pageTitle + ' · 刘佳磊研究记录。' : '刘佳磊的个人主页。AI 工程、MemAnno 与递归自改进研究。');
   for (const link of document.querySelectorAll('a[href]')) {

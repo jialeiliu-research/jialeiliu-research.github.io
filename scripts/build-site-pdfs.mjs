@@ -9,7 +9,7 @@ import {chromium} from 'playwright';
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const site = path.join(root, 'site');
 const output = path.join(site, 'assets', 'pdf');
-const sources = ['index.html','app.js','design.css','research-content.js','assets/jialei-liu.png','assets/selfos-preview.png','assets/agent-team-preview.png','assets/inbox-butler-preview.png','assets/project-previews.json','assets/sap-dcom-ai-speaker-20260611.png'];
+const sources = ['index.html','image-sources.html','app.js','design.css','research-content.js','assets/jialei-liu.png','assets/selfos-preview.png','assets/agent-team-preview.png','assets/inbox-butler-preview.png','assets/project-previews.json','assets/sap-dcom-ai-speaker-20260611.png'];
 const hashes = {};
 for (const file of sources) hashes[file] = createHash('sha256').update(await fs.readFile(path.join(site,file))).digest('hex');
 await fs.mkdir(output,{recursive:true});

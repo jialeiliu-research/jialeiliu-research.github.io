@@ -7,7 +7,7 @@ from pypdf import PdfReader
 
 root = Path(__file__).resolve().parent.parent / 'site' / 'assets' / 'pdf'
 manifest = json.loads((root / 'manifest.json').read_text(encoding='utf-8'))
-source_files = {'index.html','app.js','design.css','research-content.js','assets/jialei-liu.png',
+source_files = {'index.html','image-sources.html','app.js','design.css','research-content.js','assets/jialei-liu.png',
                 'assets/selfos-preview.png','assets/agent-team-preview.png','assets/inbox-butler-preview.png','assets/project-previews.json','assets/sap-dcom-ai-speaker-20260611.png'}
 assert set(manifest['sourceSha256']) == source_files, 'Incomplete source manifest'
 for file, digest in manifest['sourceSha256'].items():

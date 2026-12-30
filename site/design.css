@@ -376,3 +376,4 @@ details[open] summary span { transform: rotate(45deg); }
   .consulting-copy h3, .talk-copy h3 { font-size: 20px; }
   .consulting-copy>p:not(.card-kicker), .talk-copy>p:not(.card-kicker) { font-size: 13px; }
 }
+.image-source-card h2 { font-size: 22px; line-height: 1.35; margin: 0 0 18px; letter-spacing: -.4px; }
